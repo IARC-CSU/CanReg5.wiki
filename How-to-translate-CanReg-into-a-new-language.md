@@ -4,11 +4,11 @@ How to translate CanReg into a new language
 
 Intro
 -----
-This folder contains everything you need to start translating CanReg5 into your own language - just download [translations.zip](http://sourceforge.net/projects/canreg/files/Translations/translations.zip/download), unzip, and start translating using your favourite text editor. Alternatively, and I would recommend this, you can use the excellent (and free) [Attesoro](http://attesoro.org/) tool. You can also use this to _update_ a current translation.
+This folder contains everything you need to start translating CanReg5 into your own language - just download [translations.zip](http://www.iacr.com.fr/CanReg5/translate/translations.zip), unzip, and start translating using your favourite text editor. Alternatively, and I would recommend this, you can use the excellent (and free) [Attesoro](http://attesoro.org/) tool. You can also use this to _update_ a current translation.
 
 Step-by-step using Attesoro
 ---------------------------
-1. Download the [translations.zip](http://sourceforge.net/projects/canreg/files/Translations/translations.zip/download) and unzip this somewhere.
+1. Download the [translations.zip](http://www.iacr.com.fr/CanReg5/translate/translations.zip) and unzip this somewhere.
 2. Download Attesoro from [http://attesoro.org](http://attesoro.org/attesoro.1.8.01.jar "Attesoro Binary").
 3. Launch Attesoro (make sure you have the Java Runtime Environment installed.)
 4. Click "File" and "Open..." in Attesoro and locate any .properties file that you unzipped above to translate that file. (Basically you'll have to translate all the .properties files in all the sub folders from the zip file.)
@@ -20,7 +20,7 @@ Step-by-step using Attesoro
 
 Video-demo
 ----------
-Download the [translation demo video](http://sourceforge.net/projects/canreg/files/Translations/tradExample.avi/download "Live demo") for a live demo on how to use Attesoro to translate CanReg5.
+Download the [translation demo video](http://www.iacr.com.fr/CanReg5/translate/tradExample.avi "Live demo") for a live demo on how to use Attesoro to translate CanReg5.
 
 More info
 ---------
