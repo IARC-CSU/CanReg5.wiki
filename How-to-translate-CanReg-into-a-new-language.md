@@ -1,6 +1,6 @@
 How to translate CanReg into a new language
 ===========================================
-#### By: Morten Johannes ERVIK, CSU/IARC
+**By: Morten Johannes ERVIK, CSU/IARC**
 
 Intro
 -----
